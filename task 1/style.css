@@ -1,0 +1,33 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* background:#f4f4f4; */
+    padding: auto 0;
+    
+}
+
+
+
+.box1{
+    border: 5px solid rgba(171, 209, 32, 0);
+    width: 50%;
+    background-color: #f4fff4;
+}
+.headerimg{
+    width: 50%;
+    border-radius: 90px;
+    /* padding: 100px; */
+    margin: 80px;
+}
+.heroheading{
+    margin-top: 200px;
+}
+.herosection{
+    color: aquamarine;
+    font-family: serif;
+    font-weight: bold;
+    font-style: italic;
+}
+.para{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
